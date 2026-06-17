@@ -1,0 +1,4 @@
+interface:
+  display_name: "Theme Tokenization"
+  short_description: "Web、小程序、App 明暗主题与样式 token 化"
+  default_prompt: "Use $theme-tokenization to add light/dark theme support and design tokens to this project."
