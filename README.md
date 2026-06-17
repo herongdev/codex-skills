@@ -1,5 +1,7 @@
 # Codex Skills
 
+[简体中文](./README.zh-CN.md)
+
 Practical Codex skills for building and refactoring real cross-platform products.
 
 This repository starts with `theme-tokenization`, a Codex skill for turning scattered UI styling into design tokens with light/dark theme support across web apps, WeChat mini programs, HarmonyOS ArkTS, Flutter, and similar app surfaces.
